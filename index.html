@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#e8dcc0">
+<title>نهال</title>
+<link rel="icon" href="./assets/brand/nehal-logo.png">
+</head>
+<body>
+<canvas id="c" aria-label="کافه نهال"></canvas>
+
+<div id="intro">
+  <div class="intro-inner">
+    <img id="intro-logo" src="./assets/brand/nehal-logo.png" alt="نهال">
+    <p id="intro-slogan">«در باغ خودت قدم بزن.»</p>
+  </div>
+  <button id="enter" class="enter" aria-label="ورود به نهال" hidden><span>برای ورود، لمس کن</span></button>
+  <button id="skip" class="skip" hidden>رد کردن مقدمه</button>
+</div>
+
+<div id="loader"><div class="dot"></div></div>
+
+<div id="hud" hidden>
+  <button id="snd" class="icon-btn" aria-label="صدا"></button>
+  <div id="area" aria-live="polite"></div>
+  <button id="chip" class="chip" hidden></button>
+</div>
+<div id="vol" class="vol" hidden><input id="vol-r" type="range" min="0" max="1" step="0.05" aria-label="میزان صدا"><button id="mute" class="mute-btn"></button></div>
+
+<div id="joy" class="joy" hidden aria-label="جوی‌استیک حرکت"><div class="ring"></div><div class="knob"></div></div>
+
+<div id="say" class="say" hidden><div class="who">فیفی</div><p></p></div>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-card">
+    <h2>چی میل داری؟</h2>
+    <div id="menu-drinks" class="menu-grid"></div>
+    <div class="menu-sub">اگر دوست داشتی، یه چیز کوچیک هم کنارش:</div>
+    <div id="menu-desserts" class="menu-grid small"></div>
+    <div class="sheet-actions"><button id="order-go" class="primary" disabled>همین رو بیار</button><button id="order-x" class="ghost">بعداً</button></div>
+  </div>
+</div>
+
+<div id="overlay" class="overlay" hidden>
+  <button id="ov-x" class="x" aria-label="بستن">×</button>
+  <div id="ov-body"></div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
